@@ -6,7 +6,7 @@ I like working close to the machine: memory, processes, threads, sockets, and th
 
 - 🔧 **Focus:** systems programming in C / C++, UNIX, concurrency, networking
 - 🐳 **Also into:** DevOps and infrastructure (Docker, Nginx, monitoring, CI)
-- 🚧 **Currently building:** *ft_transcendence*, a team-built microservices booking platform with Spring Boot services, a React + TypeScript frontend, and Nginx, ELK, Prometheus/Grafana and Docker Compose for infrastructure
+- 🏁 **Latest:** [*ft_transcendence*](https://github.com/snoopyzak/ft_transcendence), a 5-person rental platform built as microservices, where I was Product Owner and owned the database design and monitoring
 
 ---
 
@@ -20,14 +20,24 @@ I like working close to the machine: memory, processes, threads, sockets, and th
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-### 📂 Projects
+### ⭐ Featured
+
+| Project | What it is | Highlights |
+| --- | --- | --- |
+| [**ft_transcendence**](https://github.com/snoopyzak/ft_transcendence) | *Rent Right*, a property rental platform (team of 5) | 4 Spring Boot microservices (REST and gRPC), React + TypeScript, PostgreSQL + Flyway, Nginx gateway, Prometheus/Grafana and ELK, Docker Compose, CI. **My role:** Product Owner, database schema and migrations for every service, monitoring and status page |
+| [**webserv**](https://github.com/snoopyzak/webserv) | An HTTP/1.1 server in C++98 (team of 3) | non-blocking `epoll` event loop, CGI with timeouts, multipart and chunked uploads, sessions, Nginx-style config |
+
+### 📂 More projects
 
 **Systems & UNIX**
 
