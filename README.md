@@ -6,7 +6,8 @@ I like working close to the machine: memory, processes, threads, sockets, and th
 
 - 🔧 **Focus:** systems programming in C / C++, UNIX, concurrency, networking
 - 🐳 **Also into:** DevOps and infrastructure (Docker, Nginx, monitoring, CI)
-- 🏁 **Latest:** [*ft_transcendence*](https://github.com/snoopyzak/ft_transcendence), a 5-person rental platform built as microservices, where I was Product Owner and owned the database design and monitoring
+- 🧩 **Also building:** backend and distributed systems in Go and TypeScript
+- 🏁 **Latest:** [*EmberDB*](https://github.com/snoopyzak/emberdb) (a Redis-compatible database in C++20), [*Conveyor*](https://github.com/snoopyzak/conveyor) (a distributed job queue in Go) and [*Flowboard*](https://github.com/snoopyzak/flowboard) (real-time collaborative boards in TypeScript)
 
 ---
 
@@ -14,6 +15,7 @@ I like working close to the machine: memory, processes, threads, sockets, and th
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
@@ -34,6 +36,9 @@ I like working close to the machine: memory, processes, threads, sockets, and th
 
 | Project | What it is | Highlights |
 | --- | --- | --- |
+| [**EmberDB**](https://github.com/snoopyzak/emberdb) | A Redis-compatible in-memory database in C++20 | single-threaded `epoll` server speaking RESP, 129 commands, skip-list sorted sets, append-only file with crash repair and fork-based rewrite, transactions, pub/sub, blocking lists. Works with `redis-cli` and redis-py; matches or beats Redis 7.2 in `redis-benchmark` |
+| [**Conveyor**](https://github.com/snoopyzak/conveyor) | A distributed background job queue in Go, backed by PostgreSQL | `FOR UPDATE SKIP LOCKED` claiming, `LISTEN/NOTIFY` wake-ups, leases with heartbeats and fencing, retries with backoff, dead-letter queue, cron schedules that fire exactly once across workers, REST API, live dashboard, Prometheus + Grafana |
+| [**Flowboard**](https://github.com/snoopyzak/flowboard) | Real-time collaborative Kanban boards | React 19 + Fastify + WebSockets in TypeScript; live presence, drag and drop with fractional indexing, per-field edit-conflict detection; scales horizontally through Postgres `LISTEN/NOTIFY` (two replicas behind Nginx) |
 | [**ft_transcendence**](https://github.com/snoopyzak/ft_transcendence) | *Rent Right*, a property rental platform (team of 5) | 4 Spring Boot microservices (REST and gRPC), React + TypeScript, PostgreSQL + Flyway, Nginx gateway, Prometheus/Grafana and ELK, Docker Compose, CI. **My role:** Product Owner, database schema and migrations for every service, monitoring and status page |
 | [**webserv**](https://github.com/snoopyzak/webserv) | An HTTP/1.1 server in C++98 (team of 3) | non-blocking `epoll` event loop, CGI with timeouts, multipart and chunked uploads, sessions, Nginx-style config |
 
