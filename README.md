@@ -6,8 +6,8 @@ I like working close to the machine: memory, processes, threads, sockets, and th
 
 - 🔧 **Focus:** systems programming in C / C++, UNIX, concurrency, networking
 - 🐳 **Also into:** DevOps and infrastructure (Docker, Nginx, monitoring, CI)
-- 🧩 **Also building:** backend and distributed systems in Go and TypeScript
-- 🏁 **Latest:** [*Grainfall*](https://github.com/snoopyzak/grainfall) (a falling-sand sandbox in C++ and WebAssembly, [play it here](https://snoopyzak.github.io/grainfall/)), [*Buzzline*](https://github.com/snoopyzak/buzzline) (live multiplayer quiz battles in Spring Boot and React) and [*Flowboard*](https://github.com/snoopyzak/flowboard) (real-time collaborative boards)
+- 🧩 **Also building:** full-stack web apps in TypeScript, React and Spring Boot
+- 🏁 **Latest:** [*Grainfall*](https://github.com/snoopyzak/grainfall) (a falling-sand sandbox in C++ that runs in the browser, [play it here](https://snoopyzak.github.io/grainfall/)), [*Buzzline*](https://github.com/snoopyzak/buzzline) (live multiplayer quiz battles in Spring Boot and React) and [*Flowboard*](https://github.com/snoopyzak/flowboard) (real-time collaborative boards)
 
 ---
 
@@ -15,8 +15,6 @@ I like working close to the machine: memory, processes, threads, sockets, and th
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
@@ -37,11 +35,10 @@ I like working close to the machine: memory, processes, threads, sockets, and th
 
 | Project | What it is | Highlights |
 | --- | --- | --- |
-| [**Grainfall**](https://github.com/snoopyzak/grainfall) · [▶ play](https://snoopyzak.github.io/grainfall/) | A falling-sand physics sandbox: C++20 compiled to WebAssembly | 20 elements and their chemistry (lava + water → stone, fire spreading through forests, chain-reacting gunpowder), a cache-friendly cellular automaton at ~1,000 ticks/s, a 55 KB `.wasm` with zero-copy rendering, worlds shared as compressed URLs, tests under ASan/UBSan, deployed on GitHub Pages |
+| [**Grainfall**](https://github.com/snoopyzak/grainfall) · [▶ play](https://snoopyzak.github.io/grainfall/) | A falling-sand physics sandbox: C++20 running in the browser | 20 elements and their chemistry (lava + water → stone, fire spreading through forests, chain-reacting gunpowder), a cache-friendly cellular automaton at ~1,000 ticks/s, a 55 KB engine build with zero-copy rendering, worlds shared as compressed URLs, tests under ASan/UBSan, deployed on GitHub Pages |
 | [**Buzzline**](https://github.com/snoopyzak/buzzline) | Live quiz battles: the host is on the big screen, players join from their phones with a PIN | Spring Boot 4 (Java 25) WebSocket game engine with server-timed rounds and reconnects, JWT cookie auth, PostgreSQL + Flyway, React 19 big-screen and phone UIs, Nginx with a strict CSP, Prometheus + Grafana, all in Docker Compose; integration tests play real games over real sockets |
 | [**Flowboard**](https://github.com/snoopyzak/flowboard) | Real-time collaborative boards you can share with a link | React 19 + Fastify + WebSockets in TypeScript: live cursors, invite links and QR codes, guest accounts, themes, reactions and confetti; scales horizontally through Postgres `LISTEN/NOTIFY` (two replicas behind Nginx) |
 | [**EmberDB**](https://github.com/snoopyzak/emberdb) | A Redis-compatible in-memory database in C++20 | single-threaded `epoll` server speaking RESP, 129 commands, skip-list sorted sets, append-only file with crash repair and fork-based rewrite, transactions, pub/sub, blocking lists. Works with `redis-cli` and redis-py; matches or beats Redis 7.2 in `redis-benchmark` |
-| [**Conveyor**](https://github.com/snoopyzak/conveyor) | A distributed background job queue in Go, backed by PostgreSQL | `FOR UPDATE SKIP LOCKED` claiming, `LISTEN/NOTIFY` wake-ups, leases with heartbeats and fencing, retries with backoff, dead-letter queue, cron schedules that fire exactly once across workers, REST API, live dashboard, Prometheus + Grafana |
 | [**ft_transcendence**](https://github.com/snoopyzak/ft_transcendence) | *Rent Right*, a property rental platform (team of 5) | 4 Spring Boot microservices (REST and gRPC), React + TypeScript, PostgreSQL + Flyway, Nginx gateway, Prometheus/Grafana and ELK, Docker Compose, CI. **My role:** Product Owner, database schema and migrations for every service, monitoring and status page |
 | [**webserv**](https://github.com/snoopyzak/webserv) | An HTTP/1.1 server in C++98 (team of 3) | non-blocking `epoll` event loop, CGI with timeouts, multipart and chunked uploads, sessions, Nginx-style config |
 
