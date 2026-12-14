@@ -38,7 +38,6 @@ I like working close to the machine: memory, processes, threads, sockets, and th
 | [**Grainfall**](https://github.com/snoopyzak/grainfall) · [▶ play](https://snoopyzak.github.io/grainfall/) | A falling-sand physics sandbox: C++20 running in the browser | 20 elements and their chemistry (lava + water → stone, fire spreading through forests, chain-reacting gunpowder), a cache-friendly cellular automaton at ~1,000 ticks/s, a 55 KB engine build with zero-copy rendering, worlds shared as compressed URLs, tests under ASan/UBSan, deployed on GitHub Pages |
 | [**Buzzline**](https://github.com/snoopyzak/buzzline) | Live quiz battles: the host is on the big screen, players join from their phones with a PIN | Spring Boot 4 (Java 25) WebSocket game engine with server-timed rounds and reconnects, JWT cookie auth, PostgreSQL + Flyway, React 19 big-screen and phone UIs, Nginx with a strict CSP, Prometheus + Grafana, all in Docker Compose; integration tests play real games over real sockets |
 | [**Flowboard**](https://github.com/snoopyzak/flowboard) | Real-time collaborative boards you can share with a link | React 19 + Fastify + WebSockets in TypeScript: live cursors, invite links and QR codes, guest accounts, themes, reactions and confetti; scales horizontally through Postgres `LISTEN/NOTIFY` (two replicas behind Nginx) |
-| [**EmberDB**](https://github.com/snoopyzak/emberdb) | A Redis-compatible in-memory database in C++20 | single-threaded `epoll` server speaking RESP, 129 commands, skip-list sorted sets, append-only file with crash repair and fork-based rewrite, transactions, pub/sub, blocking lists. Works with `redis-cli` and redis-py; matches or beats Redis 7.2 in `redis-benchmark` |
 | [**ft_transcendence**](https://github.com/snoopyzak/ft_transcendence) | *Rent Right*, a property rental platform (team of 5) | 4 Spring Boot microservices (REST and gRPC), React + TypeScript, PostgreSQL + Flyway, Nginx gateway, Prometheus/Grafana and ELK, Docker Compose, CI. **My role:** Product Owner, database schema and migrations for every service, monitoring and status page |
 | [**webserv**](https://github.com/snoopyzak/webserv) | An HTTP/1.1 server in C++98 (team of 3) | non-blocking `epoll` event loop, CGI with timeouts, multipart and chunked uploads, sessions, Nginx-style config |
 
@@ -72,6 +71,13 @@ I like working close to the machine: memory, processes, threads, sockets, and th
 | [**Libft**](https://github.com/snoopyzak/Libft) | My own C standard library, reused in every later project |
 | [**ft_printf**](https://github.com/snoopyzak/ft_printf) | `printf` from scratch with variadic arguments |
 | [**get_next_line**](https://github.com/snoopyzak/get_next_line) | Buffered line reader that handles many file descriptors at once |
+
+**Other side projects**
+
+| Project | What it is |
+| --- | --- |
+| [**EmberDB**](https://github.com/snoopyzak/emberdb) | A Redis-compatible in-memory database in C++20: `epoll` server speaking RESP, append-only persistence, pub/sub, transactions |
+| [**Conveyor**](https://github.com/snoopyzak/conveyor) | A PostgreSQL-backed background job queue with retries, cron schedules and a live dashboard |
 
 ---
 
