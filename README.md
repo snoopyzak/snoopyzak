@@ -84,6 +84,5 @@ I like working close to the machine: memory, processes, threads, sockets, and th
 
 ### 📫 Reach me
 
-[![LinkedIn](https://img.shields.io/badge/Snoopy-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 [![X](https://img.shields.io/badge/@snoopyzak-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/snoopyzak)
 [![GitHub](https://img.shields.io/badge/@snoopyzak-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/snoopyzak)
