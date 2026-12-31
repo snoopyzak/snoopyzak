@@ -7,7 +7,7 @@ I like working close to the machine: memory, processes, threads, sockets, and th
 - 🔧 **Focus:** systems programming in C / C++, UNIX, concurrency, networking
 - 🐳 **Also into:** DevOps and infrastructure (Docker, Nginx, monitoring, CI)
 - 🧩 **Also building:** full-stack web apps in TypeScript, React and Spring Boot
-- 🏁 **Latest:** [*Duskwarden*](https://github.com/snoopyzak/duskwarden) (a dark fantasy daily planner for Android, [see it and get it](https://snoopyzak.github.io/duskwarden/)), [*Grainfall*](https://github.com/snoopyzak/grainfall) (a falling-sand sandbox in C++ that runs in the browser, [play it here](https://snoopyzak.itch.io/grainfall)), [*Buzzline*](https://github.com/snoopyzak/buzzline) (live multiplayer quiz battles in Spring Boot and React) and [*Flowboard*](https://github.com/snoopyzak/flowboard) (real-time collaborative boards)
+- 🏁 **Latest:** [*NO-CLIP BANANA*](https://github.com/snoopyzak/noclip-banana) (a co-op game about a banana cat stuck in the backrooms, [play it on Roblox](https://www.roblox.com/share?code=11ca3df6556f2d4183b125d923e2979d&type=ExperienceDetails) or [in the browser](https://snoopyzak.itch.io/noclip-banana)), [*Duskwarden*](https://github.com/snoopyzak/duskwarden) (a dark fantasy daily planner for Android, [see it and get it](https://snoopyzak.github.io/duskwarden/)), [*Grainfall*](https://github.com/snoopyzak/grainfall) (a falling-sand sandbox in C++ that runs in the browser, [play it here](https://snoopyzak.itch.io/grainfall)), [*Buzzline*](https://github.com/snoopyzak/buzzline) (live multiplayer quiz battles in Spring Boot and React) and [*Flowboard*](https://github.com/snoopyzak/flowboard) (real-time collaborative boards)
 
 ---
 
